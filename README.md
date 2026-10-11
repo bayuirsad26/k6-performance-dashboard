@@ -353,10 +353,6 @@ thresholds: {
 4. Test with your own API endpoints
 5. Submit a pull request
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ---
 
 **Happy Performance Testing!** 🚀
